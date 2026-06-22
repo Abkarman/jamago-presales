@@ -390,23 +390,23 @@
       </div>
       <div class="field">
         <label>Entered By</label>
-        <input type="text" id="enteredBy" placeholder="KT" value="KT">
+        <input type="text" id="enteredBy" placeholder="Your initials">
       </div>
     </div>
     <div class="grid3" style="margin-top:14px">
       <div class="field">
         <label>Customer / Party Name *</label>
-        <input type="text" id="partyName" list="customerList" placeholder="TURKISH LINE SERVICE" autocomplete="off">
+        <input type="text" id="partyName" list="customerList" placeholder="Customer name" autocomplete="off">
         <datalist id="customerList"></datalist>
       </div>
       <div class="field">
         <label>Payment Terms</label>
-        <input type="text" id="paymentTerms" placeholder="Credit90Days" value="Credit90Days">
+        <input type="text" id="paymentTerms" placeholder="e.g. Credit30Days, Cash">
         <span class="hint">e.g. Credit30Days, Credit60Days, Credit90Days, Cash</span>
       </div>
       <div class="field">
         <label>Salesperson</label>
-        <input type="text" id="shippedBy" placeholder="Kotb">
+        <input type="text" id="shippedBy" placeholder="Salesperson name">
       </div>
     </div>
     <div class="grid3" style="margin-top:14px">
@@ -440,7 +440,7 @@
     <div class="grid2" style="margin-top:14px">
       <div class="field">
         <label>Customer Address</label>
-        <input type="text" id="partyAddress" placeholder="DOHA QATAR" value="DOHA QATAR">
+        <input type="text" id="partyAddress" placeholder="Customer address">
       </div>
       <div class="field">
         <label>Country</label>
@@ -450,7 +450,7 @@
     <div class="grid3" style="margin-top:14px">
       <div class="field">
         <label>Prepared By — Designation</label>
-        <input type="text" id="preparerTitle" value="Channel Sales Manager">
+        <input type="text" id="preparerTitle" placeholder="e.g. Presales Engineer">
       </div>
       <div class="field">
         <label>Prepared By — Phone</label>
@@ -564,8 +564,8 @@
 </div>
 
 <script>
-/* ── Customer List (Universe Control Particulars) ── */
-const CUSTOMERS = ["Cash Customer","Mackins Trading and Contracting","MAX PROTECT SECURITY SYSTEMS","JAMA GO SECURITY EQUIPMENT","Carins Technology professinal and trading","VISTAS INFRASTRUCTURE","ALFAISAL INTERNATIONAL BUSINESS & SECURITY SERVICES","AUSTIN SECURITY SERVICES","JBK CONTROLS W.L.L","KAMPSRA TRADING AND SERVICES","Microsec Information Solutions","ALNOURAS TRADING AND CONTRACTING COMPANY","Info Vision for Security Services","SEAMLESS SECURITY SERVICES","ESHHAR SECURITY SERVICES","NEURON TECHNOLOGIES TRADING AND MAINTENANCE","Gulf Business Machines - GBM","ALMASAKEN SECURITY COMPANY","SECUCORP SECURITY SYSTEMS (CUSTOMER)","VISIOQ FOR SECURITY SERVICES","DATA VOICE TECHNOLOGY TRADING","INFORMATICA QATAR COMPANY","GAZZAOUI AND PARTNERS QATAR","SECURE ELECTRIC","POWER M E P TRADING AND CONTRACTING","TRAFFIC TECH (GULF)","CHOICES TRADING AND CONTRACTING","TURKISH LINE SERVICE","AlBAYT ALHADETH OF SECURITY SYSTEMS","ALMASAKEN SECURITY SYSTEM","VISION TECHNICAL SOLUTIONS EST","UNI GULF TRADING & CONTRACTING","DLI SECURITY SYSTEMS AND SERVICES","ALSHAGHAIRI TRADING AND CONTRACTING CO. ELECTRA","TECHNO Q (QATAR ELECTRONIC SYSTEMS CO TE CHNO Q)","ALPHA SECURITY SERVICES","ALMANA SECURITY SYSTEMS","ALMASHRIQ SYSTEMS","Dahua Technology QFZ LLC","AXLE SYSTEMS","ZEEMAN SERVICES AND SOLUTIONS","Comfort Information Technology and Solutions","FLORA SECURITY SYSTEMS WLL","NEXTRABIT TECHNOLOGY SOLUTIONS AND TRADING","CLUSTER COMPANY","GLOBAL ARMORING FACTORY","CICS Contracting Trading & Services W.L.L","AMAN TECHNOLOGY AND TRADING","Adept tech Technology & Trading","MANNAI TRADING COMPANY W.L.L","DELTA SECURITY SYSTEMS","AL HARIB SECURITY SYSTEMS","Dahua Service Center","Jumbo Center for Devices and Security Services","HOW UNITED SERVICES","LOONS GROUP","Premier Infotech Security Services","GTECH SECURITY SERVICES","COMPUSERVE SECURITY SERVICES","JAMA Q TRADING AND CONTRACTING","Mekdam Technology W.L.L","Office Used","ALMANA SECURITY SERVICES CO","BIN OMRAN Trading & Telecommunications W.L.L","FUTURE STEPS TECHNOLOGY","Yousuf Jaber Al Jaber Security Equipment and Services","ISC Group Gulf","Hasoob Security Systems","TOTAL SECURITY SYSTEMS SOLUTIONS","NOBEL SECURITY SOLUTIONS","Petrogold Security Devices","EAST TECHNOLOGY","REGENCY SAFETY SERVICES & EQUIPMENT-RSSE","Liwan Al-Hikma Language Center","CROWN SECURITY SOLUTIONS","Mekdam Technology Solution","CITY TECHNOLOGY","Dahua Sample","TECHNOLOGY SOLUTION PROVIDER","CONSOLIDATED ENGINEERING SYSTEMS COMPANY (CESCO)","FMS Facility Management Services","DOHATNA INNOVATIVE DISTRIBUTION","MANNAI SECURITY SERVICES","SAMPLE CO","SIMPLE LOGIC","INTELLIGENT TECHNOLOGY SYSTEMS CO","THASAAMAH TECHNOLOGY","Qatar Integration Systems","TS Qatar & Communications[W.L.L]","TOTAL DESIGN TECHNOLOGY","SAMTECH SECURITY SYSTEMS","IMAR DOHA FOR SECURITY SYSTEM","ALMAJED TECHNOLOGIES","Multimedia Technology Security Services","Info Center networks and communications","BAB ISHTAR TRADING AND CONT.CO","ZERONE TECHNOLOGIES","BOSTON SECURITY SERVICES","STARK SECURITY SERVICES","AMAZETEC SOLUTIONS TRADING AND CONTRACTING","ADAX SECURITY SYSTEMS","G4S Qatar","ELEGANCIA HUMAN RESOURCES AND CONTRACTING","MBR TECHNOLOGIES","KEY TECHNICAL INTERNATIONAL -KTC","JANNISH NETWORKS AND SERVICES","ADVENT TRADING CONTRACTING AND SERVICES","Eye Catch for Security System","REMAL SECURITY SERVICES","Torch Security Devices","Connections Middle East","DYARCO TECHNOLOGY","VISTAS SECURITY SYSTEMS","CARE COM","PIXEL TECHNOLOGY SOLUTION","Trading and Agency Services Limited Company","SALAM TECHNOLOGY","ALTAMYEEZ SECURITY SYSTEMS","AMAN LINK SECURITY SYSTEMS","Microsys Communication Networks","Sales Account","Sales Discount","MEEZA QSTP LLC-PUBLIC","Bee Connect technologies WLL","JAIDAH MOTORS & TRADING CO.","General Trading & Information Technology","UNIVERSE DISTRIBUTION","MSI PROJECTS"];
+/* ── Customer List (cleared for Jama Go portal — Yousef enters customers directly) ── */
+const CUSTOMERS = [];
 
 /* ── Stock Data (743 items from DAHUA ITEMS-STOCK REPORT) ── */
 /* n = Tally stock item name, a = AERO-37#ST free qty, u = #UD35 free qty, r = reserved qty */
